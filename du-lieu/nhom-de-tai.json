@@ -1,0 +1,197 @@
+{
+  "soSinhVien": 48,
+  "soNhom": 16,
+  "svMoiNhom": 3,
+  "ghiChu": "Đề tài là gợi ý, bốc thăm ở buổi 1. Danh sách thành viên chưa có. Thuyết trình mỗi nhóm 30 phút: 12 trình bày + 10 hỏi đáp + 5 GV nhận xét + 3 chuyển. Phản biện xoay vòng trong buổi (thứ tự 1→2→3→4→1).",
+  "rubric": "4 mức theo master rubric đề cương: <30%, 30–50%, 50–80%, 80–100%; tiêu chí: cơ sở hoá học + tính toán đúng (CLO 1), phối hợp đúng tiến độ (CLO 2)",
+  "mocDuAn": [
+    {
+      "so": 1,
+      "buoi": 3,
+      "ten": "Đề cương 1 trang",
+      "trongSo": 5
+    },
+    {
+      "so": 2,
+      "buoi": 4,
+      "ten": "Phiếu quan sát tham quan + trả lời của kĩ sư (nộp sau 1 tuần)",
+      "trongSo": 5
+    },
+    {
+      "so": 3,
+      "buoi": 6,
+      "ten": "Dàn ý + tính toán/số liệu sơ bộ",
+      "trongSo": 5
+    },
+    {
+      "so": 4,
+      "buoi": 11,
+      "ten": "Bản thảo báo cáo 8–12 trang (gửi cả nhóm phản biện)",
+      "trongSo": 10
+    },
+    {
+      "so": 5,
+      "buoi": "12-15",
+      "ten": "Thuyết trình 12 phút + trả lời phản biện (điểm từng thành viên)",
+      "trongSo": 10
+    },
+    {
+      "so": 6,
+      "buoi": "12-15",
+      "ten": "Chất lượng câu hỏi khi là nhóm phản biện",
+      "trongSo": 3
+    },
+    {
+      "so": 7,
+      "buoi": 15,
+      "ten": "Đánh giá đồng đẳng trong nhóm",
+      "trongSo": 2
+    }
+  ],
+  "nhom": [
+    {
+      "so": 1,
+      "linhVuc": "xi-mang",
+      "deTaiGoiY": "Thay một phần clinker bằng xỉ lò cao hoặc tro bay ở một nhà máy xi măng miền Nam",
+      "buoiThuyetTrinh": 12,
+      "thuTuTrongBuoi": 1,
+      "phanBienNhom": 2,
+      "thanhVien": []
+    },
+    {
+      "so": 2,
+      "linhVuc": "xi-mang",
+      "deTaiGoiY": "Xi măng LC3 (đất sét nung + đá vôi) với nguồn đất sét Việt Nam",
+      "buoiThuyetTrinh": 12,
+      "thuTuTrongBuoi": 2,
+      "phanBienNhom": 3,
+      "thanhVien": []
+    },
+    {
+      "so": 3,
+      "linhVuc": "xi-mang",
+      "deTaiGoiY": "Nhiên liệu thay thế (lốp xe, bùn thải, rác phân loại) trong lò quay",
+      "buoiThuyetTrinh": 12,
+      "thuTuTrongBuoi": 3,
+      "phanBienNhom": 4,
+      "thanhVien": []
+    },
+    {
+      "so": 4,
+      "linhVuc": "xi-mang",
+      "deTaiGoiY": "Bê tông khối lớn: bài học từ đài móng Landmark 81",
+      "buoiThuyetTrinh": 12,
+      "thuTuTrongBuoi": 4,
+      "phanBienNhom": 1,
+      "thanhVien": []
+    },
+    {
+      "so": 5,
+      "linhVuc": "xi-mang",
+      "deTaiGoiY": "Bê tông trong nước sông lợ: bài học từ hầm Thủ Thiêm",
+      "buoiThuyetTrinh": 13,
+      "thuTuTrongBuoi": 1,
+      "phanBienNhom": 6,
+      "thanhVien": []
+    },
+    {
+      "so": 6,
+      "linhVuc": "xi-mang",
+      "deTaiGoiY": "Cacbon hoá và thu giữ CO2 trong vật liệu xi măng",
+      "buoiThuyetTrinh": 13,
+      "thuTuTrongBuoi": 2,
+      "phanBienNhom": 7,
+      "thanhVien": []
+    },
+    {
+      "so": 7,
+      "linhVuc": "xi-mang",
+      "deTaiGoiY": "Bê tông tự lành vết nứt",
+      "buoiThuyetTrinh": 13,
+      "thuTuTrongBuoi": 3,
+      "phanBienNhom": 8,
+      "thanhVien": []
+    },
+    {
+      "so": 8,
+      "linhVuc": "xi-mang",
+      "deTaiGoiY": "Giảm bụi và NOx ở nhà máy xi măng",
+      "buoiThuyetTrinh": 13,
+      "thuTuTrongBuoi": 4,
+      "phanBienNhom": 5,
+      "thanhVien": []
+    },
+    {
+      "so": 9,
+      "linhVuc": "gom-su",
+      "deTaiGoiY": "Phục dựng men rạn Bát Tràng bằng nguyên liệu trong nước",
+      "buoiThuyetTrinh": 14,
+      "thuTuTrongBuoi": 1,
+      "phanBienNhom": 10,
+      "thanhVien": []
+    },
+    {
+      "so": 10,
+      "linhVuc": "gom-su",
+      "deTaiGoiY": "Màu lam coban: gốm hoa lam Chu Đậu xưa và nay",
+      "buoiThuyetTrinh": 14,
+      "thuTuTrongBuoi": 2,
+      "phanBienNhom": 11,
+      "thanhVien": []
+    },
+    {
+      "so": 11,
+      "linhVuc": "gom-su",
+      "deTaiGoiY": "Men xanh đồng Biên Hoà: hoá học và cách giữ nghề",
+      "buoiThuyetTrinh": 14,
+      "thuTuTrongBuoi": 3,
+      "phanBienNhom": 12,
+      "thanhVien": []
+    },
+    {
+      "so": 12,
+      "linhVuc": "gom-su",
+      "deTaiGoiY": "Men tro trấu – vôi của Phù Lãng và Lái Thiêu",
+      "buoiThuyetTrinh": 14,
+      "thuTuTrongBuoi": 4,
+      "phanBienNhom": 9,
+      "thanhVien": []
+    },
+    {
+      "so": 13,
+      "linhVuc": "gom-su",
+      "deTaiGoiY": "Giải pháp kĩ thuật giúp bảo tồn gốm nung lộ thiên Bàu Trúc",
+      "buoiThuyetTrinh": 15,
+      "thuTuTrongBuoi": 1,
+      "phanBienNhom": 14,
+      "thanhVien": []
+    },
+    {
+      "so": 14,
+      "linhVuc": "gom-su",
+      "deTaiGoiY": "Nung nhanh gạch ốp lát trong lò con lăn",
+      "buoiThuyetTrinh": 15,
+      "thuTuTrongBuoi": 2,
+      "phanBienNhom": 15,
+      "thanhVien": []
+    },
+    {
+      "so": 15,
+      "linhVuc": "gom-su",
+      "deTaiGoiY": "Men không chì cho gốm gia dụng",
+      "buoiThuyetTrinh": 15,
+      "thuTuTrongBuoi": 3,
+      "phanBienNhom": 16,
+      "thanhVien": []
+    },
+    {
+      "so": 16,
+      "linhVuc": "gom-su",
+      "deTaiGoiY": "Tái chế thuỷ tinh và phế phẩm gốm làm nguyên liệu (dùng số liệu từ thực hành của lớp)",
+      "buoiThuyetTrinh": 15,
+      "thuTuTrongBuoi": 4,
+      "phanBienNhom": 13,
+      "thanhVien": []
+    }
+  ]
+}

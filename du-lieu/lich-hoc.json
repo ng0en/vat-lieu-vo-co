@@ -1,0 +1,194 @@
+{
+  "hocPhan": "CHEM1458 – Vật liệu vô cơ",
+  "soBuoi": 15,
+  "thoiLuongBuoiPhut": 120,
+  "ghiChu": "Ngày học cụ thể chưa có – giảng viên sẽ gửi. Tất cả học trực tiếp.",
+  "buoi": [
+    {
+      "so": 1,
+      "loai": "ly-thuyet",
+      "noiDung": "Clinker xi măng Portland: thành phần, giản đồ pha, KH/LSF, môđun, Bogue",
+      "mucDeCuong": "1.1, 1.2",
+      "cauHoiVanDe": "Vì sao clinker chỉ gồm 4 khoáng C3S, C2S, C3A, C4AF dù nguyên liệu có hàng chục oxide?",
+      "giaoViec": [
+        "Chia 16 nhóm, bốc thăm đề tài và lịch thuyết trình"
+      ],
+      "ngay": null,
+      "thuMucNoiDung": "noi-dung/tuan-01",
+      "coNoiDung": true
+    },
+    {
+      "so": 2,
+      "loai": "ly-thuyet",
+      "noiDung": "Nguyên liệu, nhiên liệu, tính phối liệu; lò quay, làm nguội, nghiền với thạch cao; phát thải CO2, bụi, NOx/SO2, đồng xử lí chất thải",
+      "mucDeCuong": "1.3–1.6, 1.8",
+      "cauHoiVanDe": "Mỏ đá vôi đổi chất lượng: phải chỉnh tỉ lệ đất sét thế nào để giữ LSF?",
+      "giaoViec": [],
+      "ngay": null,
+      "thuMucNoiDung": null,
+      "coNoiDung": false
+    },
+    {
+      "so": 3,
+      "loai": "ly-thuyet",
+      "noiDung": "Hydrat hoá C3S, C2S, C3A + thạch cao; ettringit, C–S–H; đường nhiệt lượng; phụ gia khoáng, LC3, cacbon hoá, bê tông tự lành",
+      "mucDeCuong": "1.7, 1.8",
+      "cauHoiVanDe": "Đài móng Landmark 81 dày 8,5 m và hầm Thủ Thiêm dưới sông: bê tông nào chịu được?",
+      "giaoViec": [
+        "Mốc 1 dự án: đề cương 1 trang",
+        "Phát phiếu quan sát cho buổi 4"
+      ],
+      "ngay": null,
+      "thuMucNoiDung": null,
+      "coNoiDung": false
+    },
+    {
+      "so": 4,
+      "loai": "tham-quan",
+      "noiDung": "Tham quan nhà máy hoặc trạm nghiền xi măng gần TP.HCM (nửa ngày)",
+      "mucDeCuong": "1.x",
+      "cauHoiVanDe": "Những gì học ở buổi 1–3 diễn ra thế nào ở nhà máy thật?",
+      "giaoViec": [
+        "Mốc 2 dự án: phiếu quan sát, nộp sau 1 tuần"
+      ],
+      "ngay": null,
+      "thuMucNoiDung": null,
+      "coNoiDung": false
+    },
+    {
+      "so": 5,
+      "loai": "ly-thuyet",
+      "noiDung": "Nguyên liệu gốm (dẻo, gầy, chảy), kaolinit, sứ ba cấu tử; phối liệu, huyền phù đổ rót, thế zeta",
+      "mucDeCuong": "2.1–2.3",
+      "cauHoiVanDe": "“Nhất xương nhì da, thứ ba dạc lò”: “xương” gốm gồm những gì?",
+      "giaoViec": [],
+      "ngay": null,
+      "thuMucNoiDung": null,
+      "coNoiDung": false
+    },
+    {
+      "so": 6,
+      "loai": "ly-thuyet",
+      "noiDung": "Tạo hình, sấy; biến đổi khi nung (metakaolin, mullit, thạch anh 573 °C), kết khối; lò nung, bao nung, vật liệu chịu lửa",
+      "mucDeCuong": "2.4–2.7",
+      "cauHoiVanDe": "Vì sao đất nung ở 800 °C vẫn xốp, còn sứ phải nung trên 1200 °C?",
+      "giaoViec": [
+        "Mốc 3 dự án: dàn ý và số liệu"
+      ],
+      "ngay": null,
+      "thuMucNoiDung": null,
+      "coNoiDung": false
+    },
+    {
+      "so": 7,
+      "loai": "thuc-hanh",
+      "noiDung": "Thực hành 1: nặn, tạo hình sản phẩm từ đất sét đỏ + bột thuỷ tinh; mẫu thử có vạch mốc. GV nung mộc 800 °C sau buổi",
+      "mucDeCuong": "2.4–2.6",
+      "cauHoiVanDe": "Thêm bao nhiêu bột thuỷ tinh thì xương kết khối được ở 800 °C?",
+      "giaoViec": [
+        "Phơi khô 7–10 ngày, GV nung mộc"
+      ],
+      "ngay": null,
+      "thuMucNoiDung": null,
+      "coNoiDung": false
+    },
+    {
+      "so": 8,
+      "loai": "ly-thuyet",
+      "noiDung": "Men và thuỷ tinh: Zachariasen, công thức Seger, giãn nở nhiệt, rạn men; chất màu oxide; men làng nghề; môi trường ngành gốm",
+      "mucDeCuong": "2.8, 2.9",
+      "cauHoiVanDe": "Vì sao men Bát Tràng rạn, men Biên Hoà xanh và hoa lam Chu Đậu màu lam?",
+      "giaoViec": [
+        "Mỗi nhóm tính đơn men cho Thực hành 2"
+      ],
+      "ngay": null,
+      "thuMucNoiDung": null,
+      "coNoiDung": false
+    },
+    {
+      "so": 9,
+      "loai": "thuc-hanh",
+      "noiDung": "Thực hành 2: pha men, nghiền, tráng men; mỗi nhóm đổi một yếu tố. GV nung men 780–800 °C sau buổi",
+      "mucDeCuong": "2.8",
+      "cauHoiVanDe": "Đơn men nhóm tính ở buổi 8 cho kết quả có đúng dự đoán không?",
+      "giaoViec": [
+        "Sản phẩm trả ở buổi 11"
+      ],
+      "ngay": null,
+      "thuMucNoiDung": null,
+      "coNoiDung": false
+    },
+    {
+      "so": 10,
+      "loai": "ly-thuyet",
+      "noiDung": "Vật liệu tiên tiến 1: zeolite (SiO4/AlO4, Si/Al, trao đổi cation) và MOF",
+      "mucDeCuong": "Phần 5 (bổ sung)",
+      "cauHoiVanDe": "Vì sao 1 gam MOF có thể có diện tích bề mặt hàng nghìn m²?",
+      "giaoViec": [],
+      "ngay": null,
+      "thuMucNoiDung": null,
+      "coNoiDung": false
+    },
+    {
+      "so": 11,
+      "loai": "ly-thuyet",
+      "noiDung": "Vật liệu tiên tiến 2: điện cực pin ion Li/Na (lớp, olivin, spinel); ferit spinel và tính chất từ",
+      "mucDeCuong": "Phần 5 (bổ sung)",
+      "cauHoiVanDe": "Vì sao pin LiFePO4 bền hơn nhưng chứa ít năng lượng hơn pin NMC?",
+      "giaoViec": [
+        "Trả sản phẩm gốm",
+        "Nộp phiếu kết quả thực hành",
+        "Mốc 4 dự án: bản thảo báo cáo"
+      ],
+      "ngay": null,
+      "thuMucNoiDung": null,
+      "coNoiDung": false
+    },
+    {
+      "so": 12,
+      "loai": "thuyet-trinh",
+      "noiDung": "Thuyết trình 1: nhóm 1–4 (xi măng)",
+      "mucDeCuong": "Phần 3",
+      "cauHoiVanDe": "Đề xuất có khả thi ở cơ sở cụ thể tại Việt Nam không?",
+      "giaoViec": [],
+      "ngay": null,
+      "thuMucNoiDung": null,
+      "coNoiDung": false
+    },
+    {
+      "so": 13,
+      "loai": "thuyet-trinh",
+      "noiDung": "Thuyết trình 2: nhóm 5–8 (xi măng)",
+      "mucDeCuong": "Phần 3",
+      "cauHoiVanDe": "Như buổi 12",
+      "giaoViec": [],
+      "ngay": null,
+      "thuMucNoiDung": null,
+      "coNoiDung": false
+    },
+    {
+      "so": 14,
+      "loai": "thuyet-trinh",
+      "noiDung": "Thuyết trình 3: nhóm 9–12 (gốm sứ)",
+      "mucDeCuong": "Phần 4",
+      "cauHoiVanDe": "Đề xuất có khả thi ở một cơ sở gốm sứ cụ thể không?",
+      "giaoViec": [],
+      "ngay": null,
+      "thuMucNoiDung": null,
+      "coNoiDung": false
+    },
+    {
+      "so": 15,
+      "loai": "thuyet-trinh",
+      "noiDung": "Thuyết trình 4: nhóm 13–16 (gốm sứ); tổng kết môn, giới thiệu cấu trúc đề tự luận",
+      "mucDeCuong": "Phần 4",
+      "cauHoiVanDe": "Như buổi 14",
+      "giaoViec": [
+        "Mốc 7 dự án: đánh giá đồng đẳng"
+      ],
+      "ngay": null,
+      "thuMucNoiDung": null,
+      "coNoiDung": false
+    }
+  ]
+}

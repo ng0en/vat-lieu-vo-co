@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 312" role="img" aria-label="Đường nguội nhanh và nguội chậm qua hai mốc 1250 và 500 độ C" font-family="'Be Vietnam Pro', system-ui, sans-serif">
+<path d="M44 50.3448275862069H350" fill="none" stroke="#56607a" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<text x="350" y="45.3448275862069" font-size="10" text-anchor="end" fill="#18213a">dưới 1250 °C: C3S có thể phân huỷ</text>
+<text x="39" y="54.3448275862069" font-size="10" text-anchor="end" fill="#56607a">1250</text>
+<path d="M44 164.13793103448276H350" fill="none" stroke="#56607a" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<text x="102.14" y="159.13793103448276" font-size="10" text-anchor="start" fill="#18213a">dưới 500 °C: γ-C2S bền</text>
+<text x="39" y="168.13793103448276" font-size="10" text-anchor="end" fill="#56607a">500</text>
+<text x="39" y="21" font-size="10" text-anchor="end" fill="#56607a">1450</text>
+<path d="M44 16V240H350" fill="none" stroke="#56607a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M44.0 20.0L51.6 63.4L59.3 98.1L67.0 125.8L74.6 147.9L82.3 165.5L89.9 179.6L97.5 190.8L105.2 199.8L112.9 207.0L120.5 212.7L128.2 217.3L135.8 221.0L143.4 223.9L151.1 226.2L158.8 228.1L166.4 229.6L174.0 230.7L181.7 231.7L189.3 232.5L197.0 233.1L204.7 233.5L212.3 233.9L219.9 234.2L227.6 234.5L235.3 234.7L242.9 234.8L250.6 235.0L258.2 235.1L265.9 235.1L273.5 235.2L281.1 235.2L288.8 235.3L296.4 235.3L304.1 235.3L311.8 235.4L319.4 235.4L327.1 235.4L334.7 235.4L342.3 235.4L350.0 235.4" fill="none" stroke="#2a78d6" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M44.0 20.0L51.6 27.9L59.3 35.6L67.0 42.9L74.6 50.0L82.3 56.8L89.9 63.4L97.5 69.7L105.2 75.8L112.9 81.7L120.5 87.4L128.2 92.8L135.8 98.1L143.4 103.1L151.1 108.0L158.8 112.7L166.4 117.2L174.0 121.6L181.7 125.8L189.3 129.8L197.0 133.7L204.7 137.4L212.3 141.0L219.9 144.5L227.6 147.9L235.3 151.1L242.9 154.2L250.6 157.2L258.2 160.1L265.9 162.8L273.5 165.5L281.1 168.1L288.8 170.6L296.4 172.9L304.1 175.2L311.8 177.5L319.4 179.6L327.1 181.7L334.7 183.6L342.3 185.5L350.0 187.4" fill="none" stroke="#eb6834" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="135.8" y="208.13793103448276" font-size="11" text-anchor="start" fill="#18213a" font-weight="700">Nguội nhanh</text>
+<text x="227.6" y="126.9655172413793" font-size="11" text-anchor="start" fill="#18213a" font-weight="700">Nguội chậm</text>
+<text x="197" y="258" font-size="11" text-anchor="middle" fill="#56607a">Thời gian</text>
+<text x="50" y="12" font-size="10" text-anchor="start" fill="#56607a">Nhiệt độ (°C)</text>
+<path d="M8 274h16" fill="none" stroke="#2a78d6" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<text x="30" y="278" font-size="11" text-anchor="start" fill="#18213a">Nhanh: giữ C3S và β-C2S, dễ nghiền</text>
+<path d="M8 292h16" fill="none" stroke="#eb6834" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<text x="30" y="296" font-size="11" text-anchor="start" fill="#18213a">Chậm: mất C3S, thêm CaO tự do, tự rã</text>
+<text x="180" y="310" font-size="10" text-anchor="middle" fill="#56607a">Đường minh hoạ, không phải số đo</text>
+</svg>

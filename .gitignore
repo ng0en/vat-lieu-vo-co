@@ -1,0 +1,21 @@
+node_modules
+dist
+.env
+.env.local
+
+# Bản mô tả nội bộ, không cần cho web
+CLAUDE.md
+*.log
+
+# CÓ ĐÁP ÁN – repo GitHub Pages là công khai, tuyệt đối không đưa lên.
+noi-dung/**/ban-co-dap-an.md
+# Chứa lời giải 8 bài tập bổ sung
+noi-dung/chuong-trinh-15-buoi.md
+# Chứa đáp án câu hỏi ôn tập
+du-lieu/cau-hoi-mau.json
+
+# Danh sách lớp có thông tin cá nhân sinh viên
+*.xlsx
+*.xls
+*.csv
+.env.*.local

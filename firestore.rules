@@ -1,0 +1,101 @@
+rules_version = '2';
+
+// CẢNH BÁO: deploy file này sẽ THAY TOÀN BỘ quy tắc của project.
+// Nếu dùng chung project với "Phòng Thi", phải gộp hai bộ quy tắc trước.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function laGiangVien() {
+      return request.auth != null
+        && exists(/databases/$(database)/documents/giangVien/$(request.auth.uid))
+        && get(/databases/$(database)/documents/giangVien/$(request.auth.uid)).data.role == 'teacher';
+    }
+
+    // Email phải đã xác minh, nếu không ai cũng tạo được tài khoản mật khẩu mang email người khác.
+    function emailDaXacMinh() {
+      return request.auth != null
+        && request.auth.token.get('email_verified', false) == true
+        && request.auth.token.get('email', '') != '';
+    }
+
+    function emailToi() {
+      return request.auth.token.email.lower();
+    }
+
+    // Mỗi niên khoá là một lớp học phần riêng: sinh viên chỉ vào được lớp có tên mình.
+    function laSinhVien(maLop) {
+      return emailDaXacMinh()
+        && exists(/databases/$(database)/documents/emailSV/$(emailToi()))
+        && maLop in get(/databases/$(database)/documents/emailSV/$(emailToi())).data.lop;
+    }
+
+    function mssvToi(maLop) {
+      return get(/databases/$(database)/documents/emailSV/$(emailToi())).data.lop[maLop];
+    }
+
+    // Cờ giảng viên chỉ tạo được bằng tay trong Firebase Console.
+    match /giangVien/{uid} {
+      allow get: if request.auth != null && request.auth.uid == uid;
+    }
+
+    // email -> { lop: { maLop: mssv } }
+    match /emailSV/{email} {
+      allow get: if laGiangVien() || (emailDaXacMinh() && emailToi() == email);
+      allow list, write: if laGiangVien();
+    }
+
+    match /lop/{maLop} {
+      allow get: if laGiangVien() || laSinhVien(maLop);
+      allow list, write: if laGiangVien();
+
+      match /sinhVien/{mssv} {
+        allow get: if laGiangVien() || (laSinhVien(maLop) && mssvToi(maLop) == mssv);
+        allow list, write: if laGiangVien();
+      }
+
+      // buoi/{so}: { diemDanhMo, nhan }. Mã đang chiếu nằm riêng ở ma/hienTai, sinh viên không đọc được.
+      match /buoi/{so} {
+        allow read: if laGiangVien() || laSinhVien(maLop);
+        allow write: if laGiangVien();
+        match /ma/{id} {
+          allow read, write: if laGiangVien();
+        }
+      }
+
+      // Hạn của mã tính bằng giờ máy chủ: mã đang chiếu sống 50 giây, mã vừa thay còn thêm 15 giây.
+      function maDung(so, ma) {
+        let m = get(/databases/$(database)/documents/lop/$(maLop)/buoi/$(so)/ma/hienTai).data;
+        return (ma == m.ma && request.time < m.luc + duration.value(50, 's'))
+          || (ma == m.truoc && request.time < m.luc + duration.value(15, 's'));
+      }
+
+      function tuDiemDanh(id) {
+        let d = request.resource.data;
+        let b = get(/databases/$(database)/documents/lop/$(maLop)/buoi/$(string(d.buoi))).data;
+        return d.keys().hasOnly(['mssv', 'buoi', 'trangThai', 'luc', 'ma'])
+          && d.buoi is int
+          && d.mssv == mssvToi(maLop)
+          && id == string(d.buoi) + '-' + d.mssv
+          && d.luc == request.time
+          && b.diemDanhMo == true
+          && d.trangThai == b.nhan
+          && d.ma is string
+          && maDung(string(d.buoi), d.ma);
+      }
+
+      // diemDanh/{soBuoi}-{mssv}. Sinh viên chỉ tạo được một lần, không sửa, không xoá.
+      match /diemDanh/{id} {
+        allow read: if laGiangVien() || (laSinhVien(maLop) && resource.data.mssv == mssvToi(maLop));
+        allow create: if laGiangVien() || (laSinhVien(maLop) && tuDiemDanh(id));
+        allow update, delete: if laGiangVien();
+      }
+
+      // Mỗi tài liệu là một lượt phát biểu: { mssv, buoi, luc }
+      match /diemCong/{id} {
+        allow read: if laGiangVien() || (laSinhVien(maLop) && resource.data.mssv == mssvToi(maLop));
+        allow write: if laGiangVien();
+      }
+    }
+
+    // Đường dẫn nào chưa khai báo ở trên thì mặc định bị từ chối.
+  }
+}
